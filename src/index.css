@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: hsl(215 27.9% 16.9%);
+  }
+  
+  body {
+    background-color: hsl(222.2 47.4% 11.2%);
+    color: hsl(210 40% 98%);
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50;
+  }
+  
+  .btn-primary {
+    @apply btn bg-primary text-accent hover:bg-primary/90 h-10 px-4 py-2;
+  }
+  
+  .btn-secondary {
+    @apply btn bg-surface text-primary hover:bg-surface/80 h-10 px-4 py-2;
+  }
+  
+  .btn-outline {
+    @apply btn border border-input bg-transparent hover:bg-accent hover:text-primary h-10 px-4 py-2;
+  }
+  
+  .btn-danger {
+    @apply btn bg-danger text-primary hover:bg-danger/90 h-10 px-4 py-2;
+  }
+  
+  .card {
+    @apply rounded-lg border bg-surface p-6;
+  }
+  
+  .card-glass {
+    @apply card backdrop-blur-sm bg-surface/70;
+  }
+  
+  .input {
+    @apply flex h-10 w-full rounded-md border border-input bg-transparent px-3 py-2 text-sm placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50;
+  }
+}
